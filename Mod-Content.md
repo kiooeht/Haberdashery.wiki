@@ -15,14 +15,17 @@ Other mods can include custom content for Haberdashery to use. Doing so is as ea
 See [Attachment Files](Attachment-Files).
 
 ## Custom Audio
+Haberdashery will automatically load sound files in the `audio/` subdirectory by reading `.json` files of the following format:
 ```json
 {
-  "id": "${mod.id}:SOZU",
+  "id": "${modID}:SOZU",
   "file": "sozu.ogg",
   "preload": false
 }
 ```
-TODO
+* `"id"` ID for the sound effect, this should be mod id prefixed like usual as it gets registered via BaseMod's audio registration system.
+* `"file"` The filename of the actual audio file, relative to the json file.
+* `"preload"` Whether or not to preload the audio file into memory. If true, it will be loaded during game startup, if false, it will be loaded the first time the sound is played.
 
 ## Custom Cursors
 ```json

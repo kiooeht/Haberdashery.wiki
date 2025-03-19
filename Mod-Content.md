@@ -80,7 +80,7 @@ Haberdashery animated relics support a few custom event types, as follows:
   * Example: [Sozu](https://github.com/kiooeht/Haberdashery/tree/master/src/main/resources/haberdashery/skeletons/Sozu)
 * `vfx`
   * Allows spawning a visual effect on the relic.
-  * Argument is a vfx name defined in the [Attachment](Attachment-Files) using this animation.
+  * Argument is a vfx name defined in the [Attachment](Attachment-Files#vfxinfo) using this animation.
   * Example: [Bag of Marbles](https://github.com/kiooeht/Haberdashery/tree/master/src/main/resources/haberdashery/skeletons/BagOfMarbles)
 * `onFlash`
   * Causes actions to resume when using an onFlash animation (see: TODO).

@@ -144,6 +144,8 @@ Defines a vfx that an animation can then be spawned by the [vfx custom event](Mo
 * `"extraArgs"` Map of extra arguments to pass to the vfx constructor. Requires your vfx class be written in Kotlin, as the extra arguments are mapped via named parameters in Kotlin.
 
 **Examples:**
+
+Vfx ID is `marbles`.
 ```json
 "vfx": {
   "marbles": {
@@ -152,6 +154,7 @@ Defines a vfx that an animation can then be spawned by the [vfx custom event](Mo
   }
 }
 ```
+Vfx ID is `flame`.
 ```json
 "vfx": {
   "flame": {
@@ -163,6 +166,7 @@ Defines a vfx that an animation can then be spawned by the [vfx custom event](Mo
   }
 }
 ```
+The extra argument `behind` can be passed into this class.
 ```kotlin
 class FlameParticleEffect(x: Float, y: Float, behind: Boolean = false)
 ```

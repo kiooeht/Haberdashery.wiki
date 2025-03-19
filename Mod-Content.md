@@ -28,6 +28,7 @@ Haberdashery will automatically load sound files in the `audio/` subdirectory by
 * `"preload"` Whether or not to preload the audio file into memory. If true, it will be loaded during game startup, if false, it will be loaded the first time the sound is played.
 
 ## Custom Cursors
+Custom hand and grab cursors are used when drag and dropping relics onto the character when a player is decided which relic to display when they have multiple relics that cannot all be displayed at the same time (e.g. you can't display both Runic Dome and Cultist Mask because they both cover the character's head). Haberdashery includes custom cursors for the base game characters. You may make custom cursors for your own character(s) by creating cursor images and accompanying json files.
 ```json
 {
   "character": "DEFECT",
@@ -37,9 +38,20 @@ Haberdashery will automatically load sound files in the `audio/` subdirectory by
   "hotspot": [34, 36]
 }
 ```
-TODO
+* `"character"` The name of the character's `PlayerClass` enum.
+* `"image"` The filename of the cursor image file, relative to the json file.
+* `"type"` The cursor type, either `HAND` or `GRAB`.
+* `"size"` The size to render the cursor at. Usually the same size as the image.
+  * The base game and Haberdashery cursors are 64x64, but a cursor can be any size.
+* `"hotspot"` The point on the image where interactions occur from (i.e. the position where your cursor really is), measured from the top-left corner of the image.
+
+Adding custom cursors for your custom character(s) is not required, if you do not include your own Haberdashery includes a generic fallback shown here (the hotspot is highlighted with a red cross for demonstration purposes):
+
+![genericHandHotspot](https://github.com/user-attachments/assets/554d2d32-d0ed-4af1-9e54-98fc00601512)
+![genericGrabHotspot](https://github.com/user-attachments/assets/c2da16cc-3296-4b77-8c55-fa2a446a15d0)
 
 ## Masks
+
 Masks are 8-bit greyscale images matching the size of the relic image they are intended to mask (normally 128x128 or 256x256 if using large relic art). Masks can be created with the [Mask Editor](Editor-Controls#mask-edit-controls) inside the Attachment Editor in game. Note that the Mask Editor creates masks using only pure white and pure black, if you want to use greys to get softer mask edges, you can edit your masks in an image editor of your choice.
 
 ## Skeletons

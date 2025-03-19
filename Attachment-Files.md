@@ -1,5 +1,9 @@
 While the [in game editor](Editor-Controls) can be used for creating most relic attachments, some features of relic attachments are only accessible by manually editing the json.
 
+While making manual edits of the local files (i.e. the files in the haberdashery directory in your Slay the Spire directory), you can use the [console command](Console-Commands) `haberdashery reload` to reload and update the attachments from file, so you can see your changes without closing and reopening the game.
+
+# Features
+
 * `"noFlipRoot"` `true` or `false`; if true, won't flip the relic when they player model is flipped (i.e. during the Spire Shield and Spear fight).
 * `"hideSlotNames"` Array of slot names that should be hidden by this relic.
 * `"requiredSlotNames"` Array of slot names. If any of the slots have been hidden by another relic, this relic will not be displayed.

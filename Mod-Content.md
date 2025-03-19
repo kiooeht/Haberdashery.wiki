@@ -22,6 +22,7 @@ See [Attachment Files](Attachment-Files).
   "preload": false
 }
 ```
+TODO
 
 ## Custom Cursors
 ```json
@@ -33,6 +34,7 @@ See [Attachment Files](Attachment-Files).
   "hotspot": [34, 36]
 }
 ```
+TODO
 
 ## Masks
 Masks are 8-bit greyscale images matching the size of the relic image they are intended to mask (normally 128x128 or 256x256 if using large relic art). Masks can be created with the [Mask Editor](Editor-Controls#mask-edit-controls) inside the Attachment Editor in game. Note that the Mask Editor creates masks using only pure white and pure black, if you want to use greys to get softer mask edges, you can edit your masks in an image editor of your choice.

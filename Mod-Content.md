@@ -1,4 +1,4 @@
-Other mods can include custom content for Haberdashery to use. Doing so is as easy as creating a `haberdashery` folder in the root of your mod's resources and copying the structure used by Haberdashery [here](https://github.com/kiooeht/Haberdashery/tree/master/src/main/resources/haberdashery). This page explains the structure and files.
+Other mods can include custom content for Haberdashery to use. Doing so is as easy as creating a `haberdashery` directory in the root of your mod's resources and copying the structure used by Haberdashery [here](https://github.com/kiooeht/Haberdashery/tree/master/src/main/resources/haberdashery). This page explains the structure and files.
 
 * `haberdashery/`
   * [Attachment Files](#attachment-files)
@@ -12,7 +12,9 @@ Other mods can include custom content for Haberdashery to use. Doing so is as ea
     * [Skeletons](#skeletons)
 
 ## Attachment Files
-See [Attachment Files](Attachment-Files).
+The `haberdashery/` directory should contain `.json` files that define any relic attachments.
+
+Details about the format of attachment files can be found on the [Attachment Files](Attachment-Files) page.
 
 ## Custom Audio
 Haberdashery will automatically load sound files in the `audio/` subdirectory by reading `.json` files of the following format:

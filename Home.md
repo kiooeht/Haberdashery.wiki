@@ -1,7 +1,7 @@
 Welcome to the Haberdashery wiki. This wiki covers how to use Haberdashery to create new relic attachments for characters, whether you want to
 * Add base game relics to base game characters that Haberdashery doesn't already have.
 * Add modded relics to base game characters.
-* Add relics to modded characters[<sup>1</sup>](#1-note-about-modded-characters).
+* Add relics to modded characters[<sup>Note</sup>](#note-about-modded-characters).
 
 the process is the same.
 1. Be in a run as the character you want to add relics to.
@@ -15,5 +15,5 @@ the process is the same.
     1. If you need some of the more complex attachment features that the editor doesn't cover (such as animated relics), you will need to manually edit the attachment in its json file. See [Attachment Files](Attachment-Files) for more detailed information about what can be accomplished with manual json editing.
 1. Finally, move any attachment json files and [masks](Editor-Controls#mask-edit-controls) into the haberdashery directory as per [Mod Content](Mod-Content). As the editor generates files in the local haberdashery directory in the correct structure, it is usually best to just move all the files in it to your mod's haberdashery directory as is.
 
-#### 1. Note About Modded Characters
+#### Note About Modded Characters
 Haberdashery only supports characters that use Spine animations, NOT [Spriter](https://github.com/daviscook477/BaseMod/wiki/Custom-Character-Animations#spriter-animations) animations.

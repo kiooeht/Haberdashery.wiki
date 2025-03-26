@@ -19,4 +19,4 @@
 * `reload`
   * Reloads all attachment info from file. Resets current attachments to their saved values.
 * `config`
-  * Edit haberdashery config values.
+  * Edit Haberdashery config values.

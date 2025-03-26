@@ -18,3 +18,5 @@
   * Saves all attachment info for all characters.
 * `reload`
   * Reloads all attachment info from file. Resets current attachments to their saved values.
+* `config`
+  * Edit haberdashery config values.

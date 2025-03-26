@@ -2,6 +2,17 @@ While the [in game editor](Editor-Controls) can be used for creating most relic 
 
 While making manual edits of the local files (i.e. the files in the haberdashery directory in your Slay the Spire directory), you can use the [console command](Console-Commands) `haberdashery reload` to reload and update the attachments from file, so you can see your changes without closing and reopening the game.
 
+# Shared Relics
+The character the attachments are for is defined can be replaced with `HABERDASHERY_SHARED` to make relic attachments that work for all characters.
+Any character specific attachments override any shared attachments for the same relics.
+
+**Example:**
+```json
+{
+  "HABERDASHERY_SHARED": {
+    "Runic Pyramid": {
+```
+
 # Features
 
 * `"noFlipRoot"` `true` or `false`; if true, won't flip the relic when they player model is flipped (i.e. during the Spire Shield and Spear fight).
